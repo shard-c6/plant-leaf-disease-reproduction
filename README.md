@@ -37,8 +37,8 @@ Metrics evaluated on the identical held-out 10% test set:
 
 | Model Architecture | Accuracy | Macro F1-score | Use Case |
 | :--- | :---: | :---: | :---: |
-| **ResNet-18 (★ Primary)** | **~98%+** | **~98%+** | **Production & Slide Metrics** |
-| **Custom CNN (Secondary)** | ~88% - 92% | ~88% - 91% | Internal Baseline comparison |
+| **ResNet-18 (★ Primary)** | **99.03%** | **99.06%** | **Production & Slide Metrics** |
+| **Custom CNN (Secondary)** | **96.56%** | - | Internal Baseline comparison |
 
 ---
 
