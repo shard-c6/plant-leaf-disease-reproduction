@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS Files
+.DS_Store
+
+# IPython Notebook checkpoints
+.ipynb_checkpoints/
+
+# Reference repositories and notebooks
+Plant-Disease-Prediction-using-CNN/
+the_plant_doctor/
+plant-disease-classifier-pytorch-custom-cnn.ipynb
+
+# Ignore large model weights (uncomment if you do not want to push model weights)
+# models/*.pth
