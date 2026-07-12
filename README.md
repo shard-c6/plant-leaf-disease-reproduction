@@ -80,3 +80,13 @@ Metrics evaluated on the identical held-out 10% test set:
     ├── resnet18_best.pth
     └── class_indices.json
 ```
+
+---
+
+## 🤝 Credits & References
+
+Special thanks to the developers and repositories below whose architectures, codebases, and tutorials served as valuable references during the design and replication of this pipeline:
+
+* **[the_plant_doctor](https://github.com/Denisganga/the_plant_doctor)** by [Denis Ganga](https://github.com/Denisganga) — Reference implementation for ResNet fine-tuning.
+* **[plant-disease-classifier-pytorch-custom-cnn](https://www.kaggle.com/code/sayedgamal99/plant-disease-classifier-pytorch-custom-cnn)** by [Sayed Gamal](https://www.kaggle.com/sayedgamal99) — Reference notebook for Custom PyTorch CNN architectures.
+* **[Plant-Disease-Prediction-using-CNN](https://github.com/SiddharthDhirde/Plant-Disease-Prediction-using-CNN)** by [Siddharth Dhirde](https://github.com/SiddharthDhirde) — Reference pattern for Streamlit application setup.
